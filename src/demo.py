@@ -3,7 +3,7 @@ from fanucpy import Robot
 
 robot = Robot(
     robot_model="Fanuc",
-    host="10.211.55.3",
+    host="192.168.5.13",
     port=18735,
     ee_DO_type="RDO",
     ee_DO_num=7,
